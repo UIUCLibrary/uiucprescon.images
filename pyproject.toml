@@ -31,7 +31,7 @@ Documentation = "https://www.library.illinois.edu/dccdocs/uiucprescon.images"
 Download = "https://github.com/UIUCLibrary/uiucprescon.images"
 
 [dependency-groups]
-docs = ["sphinx"]
+docs = ["sphinx; python_version>'3.12'"]
 type_checking = ["mypy", "lxml",]
 lint = [
     "bandit",
